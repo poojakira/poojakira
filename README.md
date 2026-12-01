@@ -12,7 +12,7 @@
 
 > A technical decision is only as strong as the evidence behind it, the risks it accounts for, and the team's ability to execute it.
 
-I work at the intersection of technical strategy, engineering execution, and AI security research. My background combines 3+ years of full-time software engineering and technical program delivery experience, including one year as a Technical Program Manager with graduate study in information technology and security, hands-on systems development, and applied research.
+I work at the intersection of technical strategy, engineering execution, and AI security research. My background spans 5+ years of combined software engineering, technical program management, AI security and applied research, including 3+ years of full-time professional experience and one year as a Technical Program Manager. Graduate study, part-time work and independent research are distinguished from full-time employment.
 
 I translate ambiguous problems into executable programs: defining scope, aligning stakeholders, resolving engineering dependencies, establishing measurable acceptance criteria, and connecting technical decisions to delivery outcomes. My research examines how increasingly autonomous software systems can operate within demonstrable boundaries of authority, accountability, and trust.
 
@@ -89,6 +89,7 @@ The full browser interfaces run locally using each candidate README. Each assess
 
 | Organization | Role / qualification |
 | --- | --- |
+| Independent engineering & AI security research | Aug 2024 – Present · independent projects and research |
 | Vanguard Sourcing | Technical Program Manager — Software & Security Delivery (2023–2024) |
 | Vanguard Sourcing | Associate Technical Project Coordinator & Software Engineer (2021–2023) |
 | Arizona State University | M.S. Information Technology, 2026 · GPA 3.87/4.00 |
