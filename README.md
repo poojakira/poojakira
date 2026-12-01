@@ -1,26 +1,45 @@
 <!-- Profile README for @poojakira -->
-
 <p align="center">
-  <img src="https://raw.githubusercontent.com/poojakira/poojakira/main/assets/profile-banner.svg" alt="Pooja Kiran — Security Engineering" width="100%" />
+  <img src="https://raw.githubusercontent.com/poojakira/poojakira/main/assets/profile-banner.svg" alt="Pooja Kiran — Technical Program Management, Software Engineering and AI Security Research" width="100%" />
 </p>
-
 <h1 align="center">Pooja Kiran</h1>
-<p align="center">
-  <strong>Security Engineer · AI & Agent Security · Application Security · Cloud IAM</strong>
-</p>
-
+<p align="center"><strong>Technical Program Manager | Software Engineering | AI Security Research</strong></p>
 <p align="center">
   <a href="https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/">Portfolio</a> ·
-  <a href="https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/Pooja_Kiran_Security_Engineer_Resume.pdf">Technical Resume</a> ·
-  <a href="https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/Pooja_Kiran_Engineering_Manager_Resume.pdf">Management Resume</a> ·
-  <a href="https://www.linkedin.com/in/poojakiran/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/poojakiran/">LinkedIn</a> ·
+  <a href="https://orcid.org/0009-0004-2010-9350">Research / ORCID</a>
 </p>
 
-I build security tooling for AI execution paths, workload identities, model supply chains, and security detection and investigation. My work focuses on practical policy enforcement, deterministic analysis, automated regression testing, and engineering evidence that can be independently inspected.
+> A technical decision is only as strong as the evidence behind it, the risks it accounts for, and the team's ability to execute it.
 
-## Selected engineering work
+I work at the intersection of technical strategy, engineering execution, and AI security research. My background combines 3+ years of professional software and technical program experience with graduate study in information technology and security, hands-on systems development, and applied research.
 
-The results below belong to the exact reviewed candidates in the [evidence index](RESUME_METRICS_EVIDENCE.md), dated **November 18, 2026 (America/Phoenix)**. All four release assessments remain **PARTIAL**. The candidates are available in draft PRs; they have not been merged to `main`, released, or approved for public deployment. Test counts describe bounded local verification, not field detection rates.
+I translate ambiguous problems into executable programs: defining scope, aligning stakeholders, resolving engineering dependencies, establishing measurable acceptance criteria, and connecting technical decisions to delivery outcomes. My research examines how increasingly autonomous software systems can operate within demonstrable boundaries of authority, accountability, and trust.
+
+## Professional impact
+
+| Dimension | Experience |
+| --- | --- |
+| Technical program delivery | Led software, cloud, and API programs across 3 cross-functional squads and 12+ engineers, QA professionals, and designers. |
+| Execution and governance | Managed roadmaps, sprint planning, dependencies, risk registers, and stakeholder alignment; maintained over 92% on-time milestone delivery. |
+| Engineering quality | Integrated API security reviews, threat modeling, CI/CD release gates, and root-cause analysis into delivery workflows; contributed to a 30% reduction in post-release defect escapes. |
+| Research and technical evaluation | Developed reproducible software and AI security experiments with explicit assumptions, regression tests, traceable evidence, and documented limitations. |
+
+## Engineering and research portfolio
+
+My public projects examine four interconnected problems: **what software can execute, who has authority, what artifacts can be trusted, and how decisions can be investigated.**
+
+| Research problem | Project | Reviewed local verification |
+| --- | --- | --- |
+| Agent execution and policy enforcement | [MCP Agent Security Gateway](https://github.com/poojakira/mcp-agent-security-gateway) | 834 passed · 81.80% coverage |
+| Workload identity and authorization | [AWS Agent Identity Guard](https://github.com/poojakira/aws-agent-identity-guard) | 272 passed · 3 skipped · 77.15% coverage |
+| AI model supply-chain inspection | [HF Model Provenance Scanner](https://github.com/poojakira/hf-model-provenance-scanner) | 317 passed · 3 skipped · 76.08% coverage |
+| Security telemetry and investigation | [Attack Detection Engine / Aegis HealthSec](https://github.com/poojakira/attack-detection-engine) | 332 passed · 82.47% coverage |
+
+**1,755 passing tests** across these four specific reviewed candidates (excluding separately reported subtests). These are November 18, 2026 local verification snapshots, not current production or deployment claims. All four release assessments were **PARTIAL** at that review. See the [evidence index](RESUME_METRICS_EVIDENCE.md).
+
+<details>
+<summary><strong>Technical evidence, candidate scope and release limitations</strong></summary>
 
 ### [Agent → Tool: MCP Agent Security Gateway](https://github.com/poojakira/mcp-agent-security-gateway)
 
@@ -56,7 +75,9 @@ Analysts import bounded synthetic FHIR AuditEvent data into a local React/FastAP
 
 The full browser interfaces run locally using each candidate README. Each assessment links a free guided notebook; its committed cells were executed locally, while the hosted Colab kernel remains **NOT VERIFIED**. There is no verified public hosted full security application. The notebooks and synthetic fixtures do not establish multi-user isolation, continuous monitoring, or production readiness.
 
-## More security engineering
+</details>
+
+### Additional research
 
 - [LLM Red-Team Framework](https://github.com/poojakira/llm-redteam-framework) — structured adversarial testing for LLM applications.
 - [Dataset Poisoning Detector](https://github.com/poojakira/dataset-poisoning-detector) — dataset-integrity and poisoning analysis.
@@ -64,24 +85,43 @@ The full browser interfaces run locally using each candidate README. Each assess
 - [ML Security Benchmark Suite](https://github.com/poojakira/mlsec-benchmark-suite) — evaluation harnesses for ML security.
 - [Unified ML Security Platform](https://github.com/poojakira/unified-ml-security-platform) — integrated ML security tooling.
 
-## Engineering toolkit
+## Professional and academic background
 
-**Languages & platforms:** Python, Rust, C++, Bash, FastAPI, Docker, GitHub Actions, AWS  
-**Security:** AI/LLM security, MCP/JSON-RPC, application security, IAM and least privilege, threat modeling, model supply-chain security  
-**Testing & detection:** pytest, SARIF, CodeQL, Elastic Security, SIEM telemetry, automated regression testing
+| Organization | Role / qualification |
+| --- | --- |
+| Vanguard Sourcing | Technical Program Manager — Software & Security Delivery (2023–2024) |
+| Vanguard Sourcing | Associate Technical Project Coordinator & Software Engineer (2021–2023) |
+| Arizona State University | M.S. Information Technology (Security), 2026 · GPA 3.87/4.00 |
+| Arizona State University | Graduate IT Grader (2025–2026) |
+| Honeywell Aerospace × ASU Technology Innovation Lab | Business & Compliance Lead, AEROSEC academic externship (2025) |
+| M. S. Ramaiah University of Applied Sciences | B.Tech. Computer Science and Engineering, 2023 |
 
-## Background
+Research contributions include peer-reviewed IEEE INDICON work on reinforcement learning for personalized satellite-enabled education and a KSCST-supported CubeSat research project. [Explore my research record](https://orcid.org/0009-0004-2010-9350).
 
-- **M.S., Information Technology**, Arizona State University (2026)
-- IT Grader
-- Business & Compliance Lead, AEROSEC academic technology externship (Aug–Dec 2025)
+## Areas of expertise
+
+**Program leadership:** Technical roadmaps · Cross-functional delivery · Agile execution · Dependency management · Risk and release governance · Stakeholder communication
+
+**Engineering:** Python · SQL · Rust · C++ · REST APIs · FastAPI · Docker · AWS · CI/CD
+
+**AI and security research:** Agent authorization · Model Context Protocol · Application and API security · Cloud IAM · Threat modeling · AI model supply-chain security · Adversarial evaluation
+
+**Assurance:** Automated regression testing · Evidence-driven release decisions · SARIF · CodeQL · Security telemetry · Reproducible experiments
+
+## Operating principles
+
+- Define success and failure before implementation.
+- Make ownership, authority, assumptions, and dependencies explicit.
+- Treat security and reliability as design constraints rather than late-stage checks.
+- Separate demonstrated capabilities from unverified claims.
+- Communicate technical complexity through decisions, risks, and measurable outcomes.
 
 ## Connect
 
-- Portfolio: https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/
-- LinkedIn: https://www.linkedin.com/in/poojakiran/
-- Email: poojakiranbhardwaj@gmail.com
+I am interested in technical program management, engineering program leadership, and applied AI/security research opportunities where engineering judgment and disciplined execution matter.
+
+[Portfolio](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/) · [LinkedIn](https://www.linkedin.com/in/poojakiran/) · [ORCID](https://orcid.org/0009-0004-2010-9350) · [Email](mailto:poojakiranbhardwaj@gmail.com)
 
 ---
 
-<sub>Metrics above are tied to exact candidate commits and immutable local-verification archives. They are not claims of production deployment, customer adoption, or universal detection effectiveness. Review each repository's scope, limitations, and license before reuse.</sub>
+<sub>Public project metrics are tied to specific candidate commits and bounded local verification. They do not imply production deployment, customer adoption, universal detection effectiveness, or independent certification. Consult each project's evidence, limitations, and license before reuse.</sub>
