@@ -120,7 +120,7 @@ Research contributions include peer-reviewed IEEE INDICON work on reinforcement 
 
 I am interested in technical program management, engineering program leadership, and applied AI/security research opportunities where engineering judgment and disciplined execution matter.
 
-[Portfolio](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/) · [LinkedIn](https://www.linkedin.com/in/poojakiran/) · [ORCID](https://orcid.org/0009-0004-2010-9350) · [Email](mailto:poojakiranbhardwaj@gmail.com)
+[Portfolio](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/) · [LinkedIn](https://www.linkedin.com/in/poojakiran/) · [ORCID](https://orcid.org/0009-0004-2010-9350) · Email: poojakiranbhardwaj@gmail.com
 
 ---
 
