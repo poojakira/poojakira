@@ -21,6 +21,9 @@ REQUIRED = (
 FORBIDDEN_ACTIVE = (
     "scope: prototype security gateway",
     "integration-topology prototype",
+    "honeywell",
+    "aerosec",
+    "project max",
 )
 
 MARKDOWN_LINK = re.compile(r"\[[^\]]+\]\(([^)]+)\)")
@@ -63,6 +66,24 @@ def main() -> int:
                 failures.append(
                     f"README contains retired active-system marker: {marker}"
                 )
+        for marker in (
+            "5+ years of combined experience",
+            "3+ years of full-time professional experience",
+            "one year as a Technical Program Manager",
+            ">92% on-time milestone delivery",
+            "30% reduction in post-release defect escapes",
+            "owner-reported",
+            "1,755 passing individual tests",
+            "Student Worker III – IT Grader",
+            "Smart Charge Pro",
+            "December 1 hosted regression",
+            "Pooja_Kiran_TPM_Resume.pdf",
+            "Pooja_Kiran_Security_TPM_Resume.pdf",
+            "Pooja_Kiran_Research_Program_Manager_Resume.pdf",
+            "Pooja_Kiran_TPM_Expanded_Resume.pdf",
+        ):
+            if marker not in readme:
+                failures.append(f"Missing leadership profile context: {marker}")
         failures.extend(validate_readme_links(readme))
 
     if failures:
