@@ -133,7 +133,3 @@ The full browser interfaces run locally using each candidate README. Each assess
 Interested in U.S.-based technical program management, engineering program leadership, AI/security programs and research program delivery. Open to relocation and on-site or hybrid opportunities.
 
 [Portfolio](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/) · [LinkedIn](https://www.linkedin.com/in/poojakiran/) · [ORCID](https://orcid.org/0009-0004-2010-9350) · [Email](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/#contact)
-
----
-
-<sub>Engineering metrics are tied to specific reviewed source commits and bounded verification. No production deployment, customer adoption, universal detection effectiveness or independent certification is implied. See the linked assessments and licenses before reuse.</sub>
