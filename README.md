@@ -1,42 +1,55 @@
 <!-- Profile README for @poojakira -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/poojakira/poojakira/main/assets/profile-banner.svg" alt="Pooja Kiran — Technical Program Management, Software Engineering and AI Security Research" width="100%" />
-</p>
-<h1 align="center">Pooja Kiran</h1>
-<p align="center"><strong>Technical Program Management | AI, Security & Research</strong></p>
-<p align="center">
-  <a href="https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/poojakiran/">LinkedIn</a> ·
-  <a href="https://orcid.org/0009-0004-2010-9350">Research / ORCID</a>
+  <img src="assets/profile-banner.svg" alt="Pooja Kiran — Technical Program Manager. Strategy, engineering judgment and accountable delivery." width="100%" />
 </p>
 
-> A technical decision is only as strong as the evidence behind it, the risks it accounts for, and the team's ability to execute it.
+# Pooja Kiran
 
-I work at the intersection of technical strategy, engineering execution, and AI security research. My background spans 5+ years of combined software engineering, technical program management, AI security and applied research, including 3+ years of full-time professional experience and one year as a Technical Program Manager. Graduate study, part-time work and independent research are distinguished from full-time employment.
+**Technical Program Manager | AI Governance, Security & Engineering Delivery**
 
-I translate ambiguous problems into executable programs: defining scope, aligning stakeholders, resolving engineering dependencies, establishing measurable acceptance criteria, and connecting technical decisions to delivery outcomes. My research examines how increasingly autonomous software systems can operate within demonstrable boundaries of authority, accountability, and trust.
+[Portfolio](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/) · [Resumes](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/#explore) · [LinkedIn](https://www.linkedin.com/in/poojakiran/) · [ORCID](https://orcid.org/0009-0004-2010-9350)
 
-## Professional impact
+I turn technical strategy into accountable delivery by connecting product priorities, engineering decisions and cross-functional execution. I bring **5+ years of combined experience** in software engineering, technical program management, AI security and applied research, including **3+ years of full-time professional experience and one year as a Technical Program Manager**.
 
-| Dimension | Experience |
+My focus is technology that can be built, evaluated and trusted: complex software programs, AI agent governance, cloud identity, model supply-chain security and reproducible security investigations.
+
+## Leadership impact
+
+| Outcome | How it was achieved |
 | --- | --- |
-| Technical program delivery | Led software, cloud, and API programs across 3 cross-functional squads and 12+ engineers, QA professionals, and designers. |
-| Execution and governance | Managed roadmaps, sprint planning, dependencies, risk registers, and stakeholder alignment; aligned US and India stakeholders on program milestones and delivery priorities. |
-| Engineering quality | Integrated API security reviews, threat modeling, CI/CD release gates, and root-cause analysis into delivery workflows; integrated quality and security checks into software delivery. |
-| Research and technical evaluation | Developed reproducible software and AI security experiments with explicit assumptions, regression tests, traceable evidence, and documented limitations. |
+| **>92% on-time milestone delivery** | Translated software, cloud and API roadmaps into sprint commitments, resource plans and dependency checkpoints at Vanguard Sourcing. |
+| **30% reduction in post-release defect escapes** | Integrated API security reviews, threat modeling, CI/CD release gates and root-cause analysis into delivery. |
+| **3 squads · 12+ technical professionals** | Coordinated engineering, QA and design teams, aligning US and India stakeholders on priorities and phased releases. |
+| **1,755 passing individual tests** | Developed and evaluated four independent engineering candidates with source-pinned evidence and explicit release boundaries. |
 
-## Engineering and research portfolio
+The first three rows describe professional delivery at Vanguard Sourcing; the employment outcome percentages are owner-reported. The test total is from four November 18, 2026 reviewed candidates, excluding skipped tests and separately reported native subtests. All four release assessments remain **PARTIAL**.
 
-My public projects examine four interconnected problems: **what software can execute, who has authority, what artifacts can be trusted, and how decisions can be investigated.**
+## Professional experience
 
-| Research problem | Project | Reviewed local verification |
+| Role | Organization and scope |
+| --- | --- |
+| Technical Program Manager — Software & Security Delivery | Vanguard Sourcing · Aug 2023 – Jul 2024 · full-time |
+| Associate Technical Project Coordinator & Software Engineer | Vanguard Sourcing · Jan 2021 – Jul 2023 · full-time |
+| Independent Engineering & AI Security Research | Aug 2024 – Present · independent projects and research |
+| Technical Collaborator | Cerberus · Sep – Oct 2026 · short-term collaboration |
+| Student Worker III – IT Grader | Arizona State University · Jan 2025 – May 2026 · part-time |
+
+Coordinated 31 months of client web and API delivery during my associate role, contributing Python, SQL and REST API development alongside requirements, UAT and release documentation. At Cerberus, verified attribution across three authenticated gateway identities and observed zero duplicates in identical test-batch replays. At ASU, provided rubric-based technical feedback across security compliance, configuration management and web programming. Independent work and academic participation are not represented as additional full-time employment.
+
+## Engineering portfolio
+
+Four interconnected trust boundaries: what software can execute, who has authority, what artifacts can be inspected, and how security decisions can be investigated.
+
+| Engineering solution | Intended value | Reviewed candidate results |
 | --- | --- | --- |
-| Agent execution and policy enforcement | [MCP Agent Security Gateway](https://github.com/poojakira/mcp-agent-security-gateway) | 834 passed · 81.80% coverage |
-| Workload identity and authorization | [AWS Agent Identity Guard](https://github.com/poojakira/aws-agent-identity-guard) | 272 passed · 3 skipped · 77.15% coverage |
-| AI model supply-chain inspection | [HF Model Provenance Scanner](https://github.com/poojakira/hf-model-provenance-scanner) | 317 passed · 3 skipped · 76.08% coverage |
-| Security telemetry and investigation | [Attack Detection Engine / Aegis HealthSec](https://github.com/poojakira/attack-detection-engine) | 332 passed · 82.47% coverage |
+| [MCP Agent Security Gateway](https://github.com/poojakira/mcp-agent-security-gateway) | Review agent authorization and actual tool execution before relying on automation. | 834 passed · 81.80% |
+| [AWS Agent Identity Guard](https://github.com/poojakira/aws-agent-identity-guard) | Review policy and trust risks before granting broader access. | 272 passed · 3 skipped · 77.15% |
+| [HF Model Provenance Scanner](https://github.com/poojakira/hf-model-provenance-scanner) | Inspect model artifacts without executing them. | 317 passed · 3 skipped · 76.08% |
+| [Attack Detection Engine / Aegis HealthSec](https://github.com/poojakira/attack-detection-engine) | Challenge synthetic security findings using retained evidence and same-dataset reruns. | 332 passed · 82.47% |
 
-**1,755 passing tests** across these four specific reviewed candidates (excluding separately reported subtests). These are November 18, 2026 local verification snapshots, not current production or deployment claims. All four release assessments were **PARTIAL** at that review. See the [evidence index](RESUME_METRICS_EVIDENCE.md).
+[Verification and limitations index](RESUME_METRICS_EVIDENCE.md) · [Explore project case studies](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/#work)
+
+The November local results are not current default-branch or production claims. A separate December 1 hosted Aegis regression reproduced the same reviewed candidate. Detailed scope and remaining controls are available below.
 
 <details>
 <summary><strong>Technical evidence, candidate scope and release limitations</strong></summary>
@@ -70,14 +83,15 @@ ML supply-chain reviewers compare supported local artifacts through a sealed sta
 Analysts import bounded synthetic FHIR AuditEvent data into a local React/FastAPI investigation workbench, inspect canonical detector/correlation evidence persisted in PostgreSQL, change thresholds, rerun the same dataset, and export checksummed reports. This is batch investigation.
 
 - **332 passed / 0 skipped · 82.47% local statement coverage** at source [`aa45efd2f9f7`](https://github.com/poojakira/attack-detection-engine/blob/aa45efd2f9f7e229a0ae7b7f8d77adac18d96e83/README.md).
-- Hosted [CI run 44431212087](https://github.com/poojakira/attack-detection-engine/actions/runs/44431212087) was **queued / NOT VERIFIED** at the November 19, 2026 18:12 UTC recheck. Hard parser/detector process deadlines, complete FHIR conformance, PHI/privacy/recovery/load approval, and hostile public hosting remain open.
+- Historical hosted [CI run 44431212087](https://github.com/poojakira/attack-detection-engine/actions/runs/44431212087) was **queued / NOT VERIFIED** at the November 19, 2026 18:12 UTC recheck. A separate [December 1 hosted regression](https://github.com/poojakira/Pooja_Kiran_Portfolio_Website/actions/runs/46730578320) reproduced the same reviewed candidate with 332 passing tests and 82.47% coverage. This does not establish production readiness. Hard parser/detector process deadlines, complete FHIR conformance, PHI/privacy/recovery/load approval, and hostile public hosting remain open.
 - [Source-scoped manifest](https://raw.githubusercontent.com/poojakira/attack-detection-engine/875299dd6a7ed061df792d1150371c688383fc05/release-evidence/manifest.json) · [PARTIAL release assessment](https://github.com/poojakira/attack-detection-engine/blob/875299dd6a7ed061df792d1150371c688383fc05/release-evidence/RELEASE_ASSESSMENT.md) · [Draft review](https://github.com/poojakira/attack-detection-engine/pull/58)
 
 The full browser interfaces run locally using each candidate README. Each assessment links a free guided notebook; its committed cells were executed locally, while the hosted Colab kernel remains **NOT VERIFIED**. There is no verified public hosted full security application. The notebooks and synthetic fixtures do not establish multi-user isolation, continuous monitoring, or production readiness.
 
 </details>
 
-### Additional research
+<details>
+<summary><strong>Additional engineering and research repositories</strong></summary>
 
 - [LLM Red-Team Framework](https://github.com/poojakira/llm-redteam-framework) — structured adversarial testing for LLM applications.
 - [Dataset Poisoning Detector](https://github.com/poojakira/dataset-poisoning-detector) — dataset-integrity and poisoning analysis.
@@ -85,43 +99,41 @@ The full browser interfaces run locally using each candidate README. Each assess
 - [ML Security Benchmark Suite](https://github.com/poojakira/mlsec-benchmark-suite) — evaluation harnesses for ML security.
 - [Unified ML Security Platform](https://github.com/poojakira/unified-ml-security-platform) — integrated ML security tooling.
 
-## Professional and academic background
+</details>
 
-| Organization | Role / qualification |
+## Research & education
+
+- **IEEE INDICON 2023 — first-listed author:** [A Personalized E-Learning System Using Reinforcement Learning Through Satellite](https://ieeexplore.ieee.org/document/10440852). Evaluated Q-learning across three learner scenarios and ten episodes each.
+- **KSCST 46th Series:** contributed adaptive learning software and research documentation to funded project 46S_BE_5506 within a three-student team.
+- **IOSR-JCE 2023 — co-author:** Smart Charge Pro, research on electric vehicle charging infrastructure. [Research profile](https://orcid.org/0009-0004-2010-9350).
+
+**Arizona State University** — M.S., Information Technology, May 2026 · GPA 3.87/4.00  
+**M. S. Ramaiah University of Applied Sciences** — B.Tech., Computer Science & Engineering, 2023  
+**AWS Academy Graduate** — Cloud Architecting (Apr 2025) · Cloud Security Foundations (Nov 2025)
+
+## Core capabilities
+
+**Program leadership:** Technical strategy · Roadmaps · Agile/Scrum · Resource allocation · Dependency management · RAID/RACI · KPI reporting · Stakeholder alignment · Release governance · UAT
+
+**Engineering:** Python · SQL · REST APIs · FastAPI · PostgreSQL · React · Docker · AWS · CI/CD
+
+**AI and security:** MCP · Agent authorization · Cloud IAM · Application and API security · Threat modeling · Model artifact inspection · Adversarial evaluation
+
+**Research assurance:** Experiment design · Regression testing · Evidence traceability · SARIF · Audit logging · Reproducible evaluation
+
+## Resumes & contact
+
+| Resume | PDF |
 | --- | --- |
-| Independent engineering & AI security research | Aug 2024 – Present · independent projects and research |
-| Vanguard Sourcing | Technical Program Manager — Software & Security Delivery (2023–2024) |
-| Vanguard Sourcing | Associate Technical Project Coordinator & Software Engineer (2021–2023) |
-| Arizona State University | M.S. Information Technology, 2026 · GPA 3.87/4.00 |
-| Arizona State University | Graduate IT Grader (2025–2026) |
-| M. S. Ramaiah University of Applied Sciences | B.Tech. Computer Science and Engineering, 2023 |
+| Technical Program Manager | [Engineering delivery](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/Pooja_Kiran_TPM_Resume.pdf) |
+| Security Technical Program Manager | [AI & cybersecurity](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/Pooja_Kiran_Security_TPM_Resume.pdf) |
+| Research Program Manager | [AI safety & research operations](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/Pooja_Kiran_Research_Program_Manager_Resume.pdf) |
+| Technical Program Manager — Detailed | [AI governance & product delivery](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/Pooja_Kiran_TPM_Expanded_Resume.pdf) |
 
-Research contributions include peer-reviewed IEEE INDICON work on reinforcement learning for personalized satellite-enabled education and a KSCST-supported CubeSat research project. [Explore my research record](https://orcid.org/0009-0004-2010-9350).
+Interested in U.S.-based technical program management, engineering program leadership, AI/security programs and research program delivery. Open to relocation and on-site or hybrid opportunities.
 
-## Areas of expertise
-
-**Program leadership:** Technical roadmaps · Cross-functional delivery · Agile execution · Dependency management · Risk and release governance · Stakeholder communication
-
-**Engineering:** Python · SQL · Rust · C++ · REST APIs · FastAPI · Docker · AWS · CI/CD
-
-**AI and security research:** Agent authorization · Model Context Protocol · Application and API security · Cloud IAM · Threat modeling · AI model supply-chain security · Adversarial evaluation
-
-**Assurance:** Automated regression testing · Evidence-driven release decisions · SARIF · CodeQL · Security telemetry · Reproducible experiments
-
-## Operating principles
-
-- Define success and failure before implementation.
-- Make ownership, authority, assumptions, and dependencies explicit.
-- Treat security and reliability as design constraints rather than late-stage checks.
-- Separate demonstrated capabilities from unverified claims.
-- Communicate technical complexity through decisions, risks, and measurable outcomes.
-
-## Connect
-
-I am interested in technical program management, engineering program leadership, and applied AI/security research opportunities where engineering judgment and disciplined execution matter.
-
-[Portfolio](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/) · [LinkedIn](https://www.linkedin.com/in/poojakiran/) · [ORCID](https://orcid.org/0009-0004-2010-9350) · Email: poojakiranbhardwaj@gmail.com
+[Portfolio](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/) · [LinkedIn](https://www.linkedin.com/in/poojakiran/) · [ORCID](https://orcid.org/0009-0004-2010-9350) · [Email](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/#contact)
 
 ---
 
-<sub>Public project metrics are tied to specific candidate commits and bounded local verification. They do not imply production deployment, customer adoption, universal detection effectiveness, or independent certification. Consult each project's evidence, limitations, and license before reuse.</sub>
+<sub>Engineering metrics are tied to specific reviewed source commits and bounded verification. No production deployment, customer adoption, universal detection effectiveness or independent certification is implied. See the linked assessments and licenses before reuse.</sub>
