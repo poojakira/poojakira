@@ -3,7 +3,7 @@
   <img src="https://raw.githubusercontent.com/poojakira/poojakira/main/assets/profile-banner.svg" alt="Pooja Kiran — Technical Program Management, Software Engineering and AI Security Research" width="100%" />
 </p>
 <h1 align="center">Pooja Kiran</h1>
-<p align="center"><strong>Technical Program Manager | Software Engineering | AI Security Research</strong></p>
+<p align="center"><strong>Technical Program Management | AI, Security & Research</strong></p>
 <p align="center">
   <a href="https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/poojakiran/">LinkedIn</a> ·
@@ -12,7 +12,7 @@
 
 > A technical decision is only as strong as the evidence behind it, the risks it accounts for, and the team's ability to execute it.
 
-I work at the intersection of technical strategy, engineering execution, and AI security research. My background combines 3+ years of professional software and technical program experience with graduate study in information technology and security, hands-on systems development, and applied research.
+I work at the intersection of technical strategy, engineering execution, and AI security research. My background combines 3+ years of full-time software engineering and technical program delivery experience, including one year as a Technical Program Manager with graduate study in information technology and security, hands-on systems development, and applied research.
 
 I translate ambiguous problems into executable programs: defining scope, aligning stakeholders, resolving engineering dependencies, establishing measurable acceptance criteria, and connecting technical decisions to delivery outcomes. My research examines how increasingly autonomous software systems can operate within demonstrable boundaries of authority, accountability, and trust.
 
@@ -21,8 +21,8 @@ I translate ambiguous problems into executable programs: defining scope, alignin
 | Dimension | Experience |
 | --- | --- |
 | Technical program delivery | Led software, cloud, and API programs across 3 cross-functional squads and 12+ engineers, QA professionals, and designers. |
-| Execution and governance | Managed roadmaps, sprint planning, dependencies, risk registers, and stakeholder alignment; maintained over 92% on-time milestone delivery. |
-| Engineering quality | Integrated API security reviews, threat modeling, CI/CD release gates, and root-cause analysis into delivery workflows; contributed to a 30% reduction in post-release defect escapes. |
+| Execution and governance | Managed roadmaps, sprint planning, dependencies, risk registers, and stakeholder alignment; aligned US and India stakeholders on program milestones and delivery priorities. |
+| Engineering quality | Integrated API security reviews, threat modeling, CI/CD release gates, and root-cause analysis into delivery workflows; integrated quality and security checks into software delivery. |
 | Research and technical evaluation | Developed reproducible software and AI security experiments with explicit assumptions, regression tests, traceable evidence, and documented limitations. |
 
 ## Engineering and research portfolio
@@ -91,7 +91,7 @@ The full browser interfaces run locally using each candidate README. Each assess
 | --- | --- |
 | Vanguard Sourcing | Technical Program Manager — Software & Security Delivery (2023–2024) |
 | Vanguard Sourcing | Associate Technical Project Coordinator & Software Engineer (2021–2023) |
-| Arizona State University | M.S. Information Technology (Security), 2026 · GPA 3.87/4.00 |
+| Arizona State University | M.S. Information Technology, 2026 · GPA 3.87/4.00 |
 | Arizona State University | Graduate IT Grader (2025–2026) |
 | Honeywell Aerospace × ASU Technology Innovation Lab | Business & Compliance Lead, AEROSEC academic externship (2025) |
 | M. S. Ramaiah University of Applied Sciences | B.Tech. Computer Science and Engineering, 2023 |
