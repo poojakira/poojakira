@@ -94,7 +94,6 @@ The full browser interfaces run locally using each candidate README. Each assess
 | Vanguard Sourcing | Associate Technical Project Coordinator & Software Engineer (2021–2023) |
 | Arizona State University | M.S. Information Technology, 2026 · GPA 3.87/4.00 |
 | Arizona State University | Graduate IT Grader (2025–2026) |
-| Honeywell Aerospace × ASU Technology Innovation Lab | Business & Compliance Lead, AEROSEC academic externship (2025) |
 | M. S. Ramaiah University of Applied Sciences | B.Tech. Computer Science and Engineering, 2023 |
 
 Research contributions include peer-reviewed IEEE INDICON work on reinforcement learning for personalized satellite-enabled education and a KSCST-supported CubeSat research project. [Explore my research record](https://orcid.org/0009-0004-2010-9350).
