@@ -24,21 +24,9 @@ My focus is technology that can be built, evaluated and trusted: complex softwar
 
 The first three rows describe professional delivery at Vanguard Sourcing; the employment outcome percentages are owner-reported. The test total is from four November 18, 2026 reviewed candidates, excluding skipped tests and separately reported native subtests. All four release assessments remain **PARTIAL**.
 
-## Professional experience
-
-| Role | Organization and scope |
-| --- | --- |
-| Technical Program Manager — Software & Security Delivery | Vanguard Sourcing · Aug 2023 – Jul 2024 · full-time |
-| Associate Technical Project Coordinator & Software Engineer | Vanguard Sourcing · Jan 2021 – Jul 2023 · full-time |
-| Independent Engineering & AI Security Research | Aug 2024 – Present · independent projects and research |
-| Technical Collaborator | Cerberus · Sep – Oct 2026 · short-term collaboration |
-| Student Worker III – IT Grader | Arizona State University · Jan 2025 – May 2026 · part-time |
-
-Coordinated 31 months of client web and API delivery during my associate role, contributing Python, SQL and REST API development alongside requirements, UAT and release documentation. At Cerberus, verified attribution across three authenticated gateway identities and observed zero duplicates in identical test-batch replays. At ASU, provided rubric-based technical feedback across security compliance, configuration management and web programming. Independent work and academic participation are not represented as additional full-time employment.
-
 ## Engineering portfolio
 
-Four interconnected trust boundaries: what software can execute, who has authority, what artifacts can be inspected, and how security decisions can be investigated.
+Four related engineering projects address decisions at the AI and security trust boundary: tool execution, cloud authority, model artifacts and investigation evidence. Start with the gateway; the other projects address distinct problems rather than claiming a single integrated production platform.
 
 | Engineering solution | Intended value | Reviewed candidate results |
 | --- | --- | --- |
@@ -47,7 +35,7 @@ Four interconnected trust boundaries: what software can execute, who has authori
 | [HF Model Provenance Scanner](https://github.com/poojakira/hf-model-provenance-scanner) | Inspect model artifacts without executing them. | 317 passed · 3 skipped · 76.08% |
 | [Attack Detection Engine / Aegis HealthSec](https://github.com/poojakira/attack-detection-engine) | Challenge synthetic security findings using retained evidence and same-dataset reruns. | 332 passed · 82.47% |
 
-[Verification and limitations index](RESUME_METRICS_EVIDENCE.md) · [Explore project case studies](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/#work)
+[Verification and limitations index](RESUME_METRICS_EVIDENCE.md) · [Central evidence register](https://github.com/poojakira/Pooja_Kiran_Portfolio_Website/blob/main/docs/ENGINEERING_EVIDENCE.md) · [Explore project case studies](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/#work)
 
 The November local results are not current default-branch or production claims. A separate December 1 hosted Aegis regression reproduced the same reviewed candidate. Detailed scope and remaining controls are available below.
 
@@ -91,13 +79,17 @@ The full browser interfaces run locally using each candidate README. Each assess
 </details>
 
 <details>
-<summary><strong>Additional engineering and research repositories</strong></summary>
+<summary><strong>Professional experience</strong></summary>
 
-- [LLM Red-Team Framework](https://github.com/poojakira/llm-redteam-framework) — structured adversarial testing for LLM applications.
-- [Dataset Poisoning Detector](https://github.com/poojakira/dataset-poisoning-detector) — dataset-integrity and poisoning analysis.
-- [Adversarial ML Lab](https://github.com/poojakira/adversarial-ml-lab) — experiments and tests for adversarial machine learning.
-- [ML Security Benchmark Suite](https://github.com/poojakira/mlsec-benchmark-suite) — evaluation harnesses for ML security.
-- [Unified ML Security Platform](https://github.com/poojakira/unified-ml-security-platform) — integrated ML security tooling.
+| Role | Organization and scope |
+| --- | --- |
+| Technical Program Manager — Software & Security Delivery | Vanguard Sourcing · Aug 2023 – Jul 2024 · full-time |
+| Associate Technical Project Coordinator & Software Engineer | Vanguard Sourcing · Jan 2021 – Jul 2023 · full-time |
+| Independent Engineering & AI Security Research | Aug 2024 – Present · independent projects and research |
+| Technical Collaborator | Cerberus · Sep – Oct 2026 · short-term collaboration |
+| Student Worker III – IT Grader | Arizona State University · Jan 2025 – May 2026 · part-time |
+
+Coordinated 31 months of client web and API delivery during my associate role, contributing Python, SQL and REST API development alongside requirements, UAT and release documentation. At Cerberus, verified attribution across three authenticated gateway identities and observed zero duplicates in identical test-batch replays. At ASU, provided rubric-based technical feedback across security compliance, configuration management and web programming. Independent work and academic participation are not represented as additional full-time employment.
 
 </details>
 
