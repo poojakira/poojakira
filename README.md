@@ -17,12 +17,12 @@ My focus is technology that can be built, evaluated and trusted: complex softwar
 
 | Outcome | How it was achieved |
 | --- | --- |
-| **>92% on-time milestone delivery** | Translated software, cloud and API roadmaps into sprint commitments, resource plans and dependency checkpoints at Vanguard Sourcing. |
+| **>92% on-time milestone delivery** | Translated software, cloud and API roadmaps into sprint commitments, resource plans and dependency checkpoints at a private company. |
 | **30% reduction in post-release defect escapes** | Integrated API security reviews, threat modeling, CI/CD release gates and root-cause analysis into delivery. |
 | **3 squads · 12+ technical professionals** | Coordinated engineering, QA and design teams, aligning US and India stakeholders on priorities and phased releases. |
 | **1,755 passing individual tests** | Developed and evaluated four independent engineering candidates with source-pinned evidence and explicit release boundaries. |
 
-The first three rows describe professional delivery at Vanguard Sourcing; the employment outcome percentages are owner-reported. The test total is from four November 18, 2026 reviewed candidates, excluding skipped tests and separately reported native subtests. All four release assessments remain **PARTIAL**.
+The first three rows describe professional delivery at a private company; the employment outcome percentages are owner-reported. The test total is from four November 18, 2026 reviewed candidates, excluding skipped tests and separately reported native subtests. All four release assessments remain **PARTIAL**.
 
 ## Engineering portfolio
 
@@ -83,8 +83,8 @@ The full browser interfaces run locally using each candidate README. Each assess
 
 | Role | Organization and scope |
 | --- | --- |
-| Technical Program Manager — Software & Security Delivery | Vanguard Sourcing · Aug 2023 – Jul 2024 · full-time |
-| Associate Technical Project Coordinator & Software Engineer | Vanguard Sourcing · Jan 2021 – Jul 2023 · full-time |
+| Technical Program Manager — Software & Security Delivery | Private Company · Aug 2023 – Jul 2024 · full-time |
+| Associate Technical Project Coordinator & Software Engineer | Private Company · Jan 2021 – Jul 2023 · full-time |
 | Independent Engineering & AI Security Research | Aug 2024 – Present · independent projects and research |
 | Technical Collaborator | Cerberus · Sep – Oct 2026 · short-term collaboration |
 | Student Worker III – IT Grader | Arizona State University · Jan 2025 – May 2026 · part-time |
