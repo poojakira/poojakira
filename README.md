@@ -1,43 +1,31 @@
-<!-- Profile README for @poojakira -->
-<p align="center">
-  <img src="assets/profile-banner.svg" alt="Pooja Kiran — Technical Program Manager. Strategy, engineering judgment and accountable delivery." width="100%" />
-</p>
-
 # Pooja Kiran
 
-**Technical Program Manager | AI Governance, Security & Engineering Delivery**
+**Technical Program Manager | Software Delivery, Cross-Functional Engineering & API Security**
 
-[Portfolio](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/) · [Resumes](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/#explore) · [LinkedIn](https://www.linkedin.com/in/poojakiran/) · [ORCID](https://orcid.org/0009-0004-2010-9350)
+[Portfolio](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/) · [TPM resume (PDF)](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/Pooja_Kiran_TPM_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/poojakiran/) · [Contact](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/#contact)
 
-I turn technical strategy into accountable delivery by connecting product priorities, engineering decisions and cross-functional execution. I bring **5+ years of combined experience** in software engineering, technical program management, AI security and applied research, including **3+ years of full-time professional experience and one year as a Technical Program Manager**.
+I coordinate software delivery across engineering, QA and design, bringing hands-on Python, SQL and API engineering experience to program planning, dependency management, release readiness and risk decisions.
 
-My focus is technology that can be built, evaluated and trusted: complex software programs, AI agent governance, cloud identity, model supply-chain security and reproducible security investigations.
+## Professional delivery
 
-## Leadership impact
+- **Technical Program Manager (Aug 2023 – Jul 2024):** coordinated software, cloud and API releases involving 12+ engineering, QA and design professionals. Reported >92% on-time milestone delivery and a 30% reduction in post-release defect escapes.
+- **Associate Technical Project Coordinator & Software Engineer (Jan 2021 – Jul 2023):** translated client requirements into sprint tasks, coordinated UAT and release documentation, and contributed backend code.
+- **M.S., Information Technology**, Arizona State University, May 2026 (GPA 3.87/4.00).
 
-| Outcome | How it was achieved |
+The delivery outcomes above are owner-reported from full-time work at a private company (confidential employer). Independent engineering projects and academic work are separate from full-time industry employment.
+
+## Selected independent engineering
+
+| Project | What it demonstrates |
 | --- | --- |
-| **>92% on-time milestone delivery** | Translated software, cloud and API roadmaps into sprint commitments, resource plans and dependency checkpoints at a private company (confidential employer). |
-| **30% reduction in post-release defect escapes** | Integrated API security reviews, threat modeling, CI/CD release gates and root-cause analysis into delivery. |
-| **3 squads · 12+ technical professionals** | Coordinated engineering, QA and design teams, aligning US and India stakeholders on priorities and phased releases. |
-| **1,755 passing individual tests** | Developed and evaluated four independent engineering candidates with source-pinned evidence and explicit release boundaries. |
+| [MCP Agent Security Gateway](https://github.com/poojakira/mcp-agent-security-gateway) | Authorization, release criteria and testable agent-tool execution decisions. |
+| [HF Model Provenance Scanner](https://github.com/poojakira/hf-model-provenance-scanner) | Risk identification and review of model artifacts without executing them. |
 
-The first three rows describe professional delivery at a private company (confidential employer); the employment outcome percentages are owner-reported. The test total is from four November 18, 2026 reviewed candidates, excluding skipped tests and separately reported native subtests. All four release assessments remain **PARTIAL**.
+Additional engineering: [AWS Agent Identity Guard](https://github.com/poojakira/aws-agent-identity-guard) · [Attack Detection Engine](https://github.com/poojakira/attack-detection-engine).
 
-## Engineering portfolio
+These are independently developed, bounded engineering candidates, not commercial production deployments. All four November 18 reviewed release assessments remain PARTIAL. The dated baseline of 1,755 passing individual tests measures candidate verification, not commercial impact. [Dated engineering evidence and limitations](https://github.com/poojakira/Pooja_Kiran_Portfolio_Website/blob/main/docs/ENGINEERING_EVIDENCE.md) · [Evidence index](RESUME_METRICS_EVIDENCE.md).
 
-Four related engineering projects address decisions at the AI and security trust boundary: tool execution, cloud authority, model artifacts and investigation evidence. Start with the gateway; the other projects address distinct problems rather than claiming a single integrated production platform.
-
-| Engineering solution | Intended value | Reviewed candidate results |
-| --- | --- | --- |
-| [MCP Agent Security Gateway](https://github.com/poojakira/mcp-agent-security-gateway) | Review agent authorization and actual tool execution before relying on automation. | 834 passed · 81.80% |
-| [AWS Agent Identity Guard](https://github.com/poojakira/aws-agent-identity-guard) | Review policy and trust risks before granting broader access. | 272 passed · 3 skipped · 77.15% |
-| [HF Model Provenance Scanner](https://github.com/poojakira/hf-model-provenance-scanner) | Inspect model artifacts without executing them. | 317 passed · 3 skipped · 76.08% |
-| [Attack Detection Engine / Aegis HealthSec](https://github.com/poojakira/attack-detection-engine) | Challenge synthetic security findings using retained evidence and same-dataset reruns. | 332 passed · 82.47% |
-
-[Verification and limitations index](RESUME_METRICS_EVIDENCE.md) · [Central evidence register](https://github.com/poojakira/Pooja_Kiran_Portfolio_Website/blob/main/docs/ENGINEERING_EVIDENCE.md) · [Explore project case studies](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/#work)
-
-The November local results are not current default-branch or production claims. A separate December 1 hosted Aegis regression reproduced the same reviewed candidate. Detailed scope and remaining controls are available below.
+Open to full-time technical program management and technical project management roles across the U.S.; available for on-site or hybrid work and relocation.
 
 <details>
 <summary><strong>Technical evidence, candidate scope and release limitations</strong></summary>
@@ -122,6 +110,6 @@ Coordinated 31 months of client web and API delivery during my associate role, c
 | Research Program Manager | [AI safety & research operations](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/Pooja_Kiran_Research_Program_Manager_Resume.pdf) |
 | Technical Program Manager — Detailed | [AI governance & product delivery](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/Pooja_Kiran_TPM_Expanded_Resume.pdf) |
 
-Interested in U.S.-based technical program management, engineering program leadership, AI/security programs and research program delivery. Open to relocation and on-site or hybrid opportunities.
+Interested in U.S.-based technical program and technical project management, particularly software delivery and security-related programs. Open to relocation and on-site or hybrid opportunities.
 
 [Portfolio](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/) · [LinkedIn](https://www.linkedin.com/in/poojakiran/) · [ORCID](https://orcid.org/0009-0004-2010-9350) · [Email](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/#contact)
