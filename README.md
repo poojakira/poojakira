@@ -6,6 +6,8 @@
 
 I coordinate software delivery across engineering, QA and design, bringing hands-on Python, SQL and API engineering experience to program planning, dependency management, release readiness and risk decisions.
 
+I have **5+ years of combined experience** across software engineering, technical program management, AI security and applied research. That total includes **3+ years of full-time professional experience and one year as a Technical Program Manager**; the remainder is part-time university employment, independent engineering and academic research rather than full-time industry employment.
+
 ## Professional delivery
 
 - **Technical Program Manager (Aug 2023 – Jul 2024):** coordinated software, cloud and API releases involving 12+ engineering, QA and design professionals. Reported >92% on-time milestone delivery and a 30% reduction in post-release defect escapes.
