@@ -1,33 +1,47 @@
 # Pooja Kiran
 
-**Technical Program Manager | Software Delivery, Cross-Functional Engineering & API Security**
+**Technical Program Manager | Software Delivery, Engineering Programs & Security**
 
 [Portfolio](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/) · [TPM resume (PDF)](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/Pooja_Kiran_TPM_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/poojakiran/) · [Contact](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/#contact)
 
-I coordinate software delivery across engineering, QA and design, bringing hands-on Python, SQL and API engineering experience to program planning, dependency management, release readiness and risk decisions.
+My background combines software development with technical project coordination and program delivery. I work on requirements, engineering dependencies, delivery risks, QA handoffs and release readiness, with software and security knowledge to support technical decisions.
 
-I have **5+ years of combined experience** across software engineering, technical program management, AI security and applied research. That total includes **3+ years of full-time professional experience and one year as a Technical Program Manager**; the remainder is part-time university employment, independent engineering and academic research rather than full-time industry employment.
+## Program management capabilities
 
-## Professional delivery
+- Cross-functional engineering delivery, program planning and technical requirements
+- Dependency tracking, risk identification and mitigation, release readiness
+- Stakeholder communication, engineering and QA coordination, delivery accountability
 
-- **Technical Program Manager (Aug 2023 – Jul 2024):** coordinated software, cloud and API releases involving 12+ engineering, QA and design professionals. Reported >92% on-time milestone delivery and a 30% reduction in post-release defect escapes.
-- **Associate Technical Project Coordinator & Software Engineer (Jan 2021 – Jul 2023):** translated client requirements into sprint tasks, coordinated UAT and release documentation, and contributed backend code.
-- **M.S., Information Technology**, Arizona State University, May 2026 (GPA 3.87/4.00).
+## Career progression
 
-The delivery outcomes above are owner-reported from full-time work at a private company (confidential employer). Independent engineering projects and academic work are separate from full-time industry employment.
-
-## Selected independent engineering
-
-| Project | What it demonstrates |
+| Role | Organization and dates |
 | --- | --- |
-| [MCP Agent Security Gateway](https://github.com/poojakira/mcp-agent-security-gateway) | Authorization, release criteria and testable agent-tool execution decisions. |
-| [HF Model Provenance Scanner](https://github.com/poojakira/hf-model-provenance-scanner) | Risk identification and review of model artifacts without executing them. |
+| Technical Program Manager, Software & Security Delivery | Private Company (Confidential Employer) · Aug 2023 to Jul 2024 |
+| Associate Technical Project Coordinator & Software Engineer | Private Company (Confidential Employer) · Jan 2021 to Jul 2023 |
 
-Additional engineering: [AWS Agent Identity Guard](https://github.com/poojakira/aws-agent-identity-guard) · [Attack Detection Engine](https://github.com/poojakira/attack-detection-engine).
+I progressed from Python, SQL and REST API development alongside project coordination into a formal technical program management role.
 
-These are independently developed, bounded engineering candidates, not commercial production deployments. All four November 18 reviewed release assessments remain PARTIAL. The dated baseline of 1,755 passing individual tests measures candidate verification, not commercial impact. [Dated engineering evidence and limitations](https://github.com/poojakira/Pooja_Kiran_Portfolio_Website/blob/main/docs/ENGINEERING_EVIDENCE.md) · [Evidence index](RESUME_METRICS_EVIDENCE.md).
+### Selected delivery responsibilities
 
-Open to full-time technical program management and technical project management roles across the U.S.; available for on-site or hybrid work and relocation.
+- Coordinated software and API releases, milestone planning, dependencies and stakeholder communication.
+- Coordinated QA handoffs and user acceptance testing, maintained API validation checklists and followed up on delivery risks.
+- Worked on API security reviews, threat modeling, release gates and defect follow-up.
+
+### Other experience
+
+- Student Worker III – IT Grader, Arizona State University (Jan 2025 to May 2026, part-time university employment).
+- Technical Collaborator, Cerberus (Sep to Oct 2026, short-term technical collaboration).
+- Independent AI security research and engineering (Aug 2024 to present; not represented as industry employment).
+
+## Selected independent technical projects
+
+| Project | Problem and design focus |
+| --- | --- |
+| [MCP Agent Security Gateway](https://github.com/poojakira/mcp-agent-security-gateway) | Agent tool authorization, failure handling and evidence of execution. |
+| [HF Model Provenance Scanner](https://github.com/poojakira/hf-model-provenance-scanner) | Static inspection of model artifacts and supply-chain risks without loading models. |
+| [AWS Agent Identity Guard](https://github.com/poojakira/aws-agent-identity-guard) | IAM policy review, risk findings and CI integration. |
+
+These projects demonstrate independent engineering judgment, not commercial deployment or enterprise program ownership. [Engineering evidence and limitations](https://github.com/poojakira/Pooja_Kiran_Portfolio_Website/blob/main/docs/ENGINEERING_EVIDENCE.md) · [Evidence index](RESUME_METRICS_EVIDENCE.md).
 
 <details>
 <summary><strong>Technical evidence, candidate scope and release limitations</strong></summary>
@@ -68,50 +82,18 @@ The full browser interfaces run locally using each candidate README. Each assess
 
 </details>
 
-<details>
-<summary><strong>Professional experience</strong></summary>
-
-| Role | Organization and scope |
-| --- | --- |
-| Technical Program Manager — Software & Security Delivery | Private Company (Confidential Employer) · Aug 2023 – Jul 2024 · full-time |
-| Associate Technical Project Coordinator & Software Engineer | Private Company (Confidential Employer) · Jan 2021 – Jul 2023 · full-time |
-| Independent Engineering & AI Security Research | Aug 2024 – Present · independent projects and research |
-| Technical Collaborator | Cerberus · Sep – Oct 2026 · short-term collaboration |
-| Student Worker III – IT Grader | Arizona State University · Jan 2025 – May 2026 · part-time |
-
-Coordinated 31 months of client web and API delivery during my associate role, contributing Python, SQL and REST API development alongside requirements, UAT and release documentation. At Cerberus, verified attribution across three authenticated gateway identities and observed zero duplicates in identical test-batch replays. At ASU, provided rubric-based technical feedback across security compliance, configuration management and web programming. Independent work and academic participation are not represented as additional full-time employment.
-
-</details>
-
 ## Research & education
 
-- **IEEE INDICON 2023 — first-listed author:** [A Personalized E-Learning System Using Reinforcement Learning Through Satellite](https://ieeexplore.ieee.org/document/10440852). Evaluated Q-learning across three learner scenarios and ten episodes each.
+- **IEEE INDICON 2023 | first-listed author:** [A Personalized E-Learning System Using Reinforcement Learning Through Satellite](https://ieeexplore.ieee.org/document/10440852). Evaluated Q-learning across three learner scenarios and ten episodes each.
 - **KSCST 46th Series:** contributed adaptive learning software and research documentation to funded project 46S_BE_5506 within a three-student team.
-- **IOSR-JCE 2023 — co-author:** Smart Charge Pro, research on electric vehicle charging infrastructure. [Research profile](https://orcid.org/0009-0004-2010-9350).
+- **IOSR-JCE 2023 | co-author:** Smart Charge Pro, research on electric vehicle charging infrastructure. [Research profile](https://orcid.org/0009-0004-2010-9350).
 
-**Arizona State University** — M.S., Information Technology, May 2026 · GPA 3.87/4.00  
-**M. S. Ramaiah University of Applied Sciences** — B.Tech., Computer Science & Engineering, 2023  
-**AWS Academy Graduate** — Cloud Architecting (Apr 2025) · Cloud Security Foundations (Nov 2025)
+**Arizona State University** | M.S., Information Technology, May 2026  
+**M. S. Ramaiah University of Applied Sciences** | B.Tech., Computer Science & Engineering, 2023  
+**AWS Academy course completions** | Cloud Architecting (Apr 2025) · Cloud Security Foundations (Nov 2025)
 
-## Core capabilities
+## Resume and contact
 
-**Program leadership:** Technical strategy · Roadmaps · Agile/Scrum · Resource allocation · Dependency management · RAID/RACI · KPI reporting · Stakeholder alignment · Release governance · UAT
+[Technical Program Manager resume (PDF)](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/Pooja_Kiran_TPM_Resume.pdf) · [Portfolio](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/) · [LinkedIn](https://www.linkedin.com/in/poojakiran/) · [Contact](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/#contact)
 
-**Engineering:** Python · SQL · REST APIs · FastAPI · PostgreSQL · React · Docker · AWS · CI/CD
-
-**AI and security:** MCP · Agent authorization · Cloud IAM · Application and API security · Threat modeling · Model artifact inspection · Adversarial evaluation
-
-**Research assurance:** Experiment design · Regression testing · Evidence traceability · SARIF · Audit logging · Reproducible evaluation
-
-## Resumes & contact
-
-| Resume | PDF |
-| --- | --- |
-| Technical Program Manager | [Engineering delivery](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/Pooja_Kiran_TPM_Resume.pdf) |
-| Security Technical Program Manager | [AI & cybersecurity](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/Pooja_Kiran_Security_TPM_Resume.pdf) |
-| Research Program Manager | [AI safety & research operations](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/Pooja_Kiran_Research_Program_Manager_Resume.pdf) |
-| Technical Program Manager — Detailed | [AI governance & product delivery](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/Pooja_Kiran_TPM_Expanded_Resume.pdf) |
-
-Interested in U.S.-based technical program and technical project management, particularly software delivery and security-related programs. Open to relocation and on-site or hybrid opportunities.
-
-[Portfolio](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/) · [LinkedIn](https://www.linkedin.com/in/poojakiran/) · [ORCID](https://orcid.org/0009-0004-2010-9350) · [Email](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/#contact)
+Interested in full-time technical program and technical project management roles in the United States, with a focus on software delivery and security-related programs. Open to relocation and on-site or hybrid work.
