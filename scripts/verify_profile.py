@@ -67,23 +67,28 @@ def main() -> int:
                     f"README contains retired active-system marker: {marker}"
                 )
         for marker in (
-            "5+ years of combined experience",
-            "3+ years of full-time professional experience",
-            "one year as a Technical Program Manager",
-            ">92% on-time milestone delivery",
-            "30% reduction in post-release defect escapes",
-            "owner-reported",
-            "1,755 passing individual tests",
+            "Technical Program Manager | Software Delivery, Engineering Programs & Security",
+            "Private Company (Confidential Employer)",
+            "Aug 2023 to Jul 2024",
+            "Jan 2021 to Jul 2023",
             "Student Worker III – IT Grader",
+            "short-term technical collaboration",
+            "not represented as industry employment",
             "Smart Charge Pro",
             "December 1 hosted regression",
             "Pooja_Kiran_TPM_Resume.pdf",
-            "Pooja_Kiran_Security_TPM_Resume.pdf",
-            "Pooja_Kiran_Research_Program_Manager_Resume.pdf",
-            "Pooja_Kiran_TPM_Expanded_Resume.pdf",
         ):
             if marker not in readme:
                 failures.append(f"Missing leadership profile context: {marker}")
+        for marker in (
+            "5+ years of combined experience",
+            "3+ years of full-time professional experience",
+            ">92% on-time milestone delivery",
+            "30% reduction in post-release defect escapes",
+            "12+ engineering",
+        ):
+            if marker.lower() in readme_lower:
+                failures.append(f"Unsubstantiated active professional claim: {marker}")
         failures.extend(validate_readme_links(readme))
 
     if failures:
