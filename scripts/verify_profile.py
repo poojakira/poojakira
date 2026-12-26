@@ -21,9 +21,12 @@ REQUIRED = (
 FORBIDDEN_ACTIVE = (
     "scope: prototype security gateway",
     "integration-topology prototype",
-    "honeywell",
     "aerosec",
     "project max",
+    "information technology (security)",
+    "m.s., information technology",
+    "bharadwaj",
+    "\u2014",
 )
 
 MARKDOWN_LINK = re.compile(r"\[[^\]]+\]\(([^)]+)\)")
@@ -77,13 +80,25 @@ def main() -> int:
             "Student Worker III – IT Grader",
             "Smart Charge Pro",
             "December 1 hosted regression",
+            "Pooja_Kiran_Product_Manager_Resume.pdf",
             "Pooja_Kiran_TPM_Resume.pdf",
-            "Pooja_Kiran_Security_TPM_Resume.pdf",
-            "Pooja_Kiran_Research_Program_Manager_Resume.pdf",
-            "Pooja_Kiran_TPM_Expanded_Resume.pdf",
+            "Technical Program Manager | Product Management, AI Security & Partner Enablement",
+            "Master of Science in Information Technology",
+            "AI Security & Governance (Contributor)",
+            "Private Company (Confidential Employer)",
+            "Partner-verified",
+            "Candidate-reported",
+            "$120,000 proposed first-year plan",
         ):
             if marker not in readme:
                 failures.append(f"Missing leadership profile context: {marker}")
+        for match in re.finditer(r"\$120,000", readme):
+            window = readme[max(0, match.start() - 60) : match.end() + 60].lower()
+            if "propos" not in window:
+                failures.append("README presents $120,000 without proposal context")
+        primary = readme.split("Pooja_Kiran_Product_Manager_Resume.pdf", 1)[0]
+        if "Pooja_Kiran_TPM_Resume.pdf" in primary:
+            failures.append("Primary resume must be linked before the TPM version")
         failures.extend(validate_readme_links(readme))
 
     if failures:
