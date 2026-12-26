@@ -70,18 +70,16 @@ def main() -> int:
                     f"README contains retired active-system marker: {marker}"
                 )
         for marker in (
-            "5+ years of combined experience",
             "3+ years of full-time professional experience",
             "one year as a Technical Program Manager",
             ">92% on-time milestone delivery",
-            "30% reduction in post-release defect escapes",
-            "owner-reported",
+            "30% reduction in reported post-release defects",
+            "I recommend release order",
             "1,755 passing individual tests",
             "Student Worker III – IT Grader",
             "Smart Charge Pro",
             "December 1 hosted regression",
             "Pooja_Kiran_Product_Manager_Resume.pdf",
-            "Pooja_Kiran_TPM_Resume.pdf",
             "Technical Program Manager | Product Management, AI Security & Partner Enablement",
             "Master of Science in Information Technology",
             "AI Security & Governance (Contributor)",
@@ -96,9 +94,15 @@ def main() -> int:
             window = readme[max(0, match.start() - 60) : match.end() + 60].lower()
             if "propos" not in window:
                 failures.append("README presents $120,000 without proposal context")
-        primary = readme.split("Pooja_Kiran_Product_Manager_Resume.pdf", 1)[0]
-        if "Pooja_Kiran_TPM_Resume.pdf" in primary:
-            failures.append("Primary resume must be linked before the TPM version")
+        pdf_links = [
+            url for url in MARKDOWN_LINK.findall(readme) if url.endswith(".pdf")
+        ]
+        if pdf_links != [
+            "https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/Pooja_Kiran_Product_Manager_Resume.pdf"
+        ]:
+            failures.append("Link only the current primary portfolio resume")
+        if "decide what ships first" in readme or "5+ years of combined" in readme:
+            failures.append("Release authority or experience exceeds the dated scope")
         failures.extend(validate_readme_links(readme))
 
     if failures:
