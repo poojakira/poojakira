@@ -4,16 +4,17 @@
 
 [Portfolio](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/) · [Resume (PDF)](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/Pooja_Kiran_Product_Manager_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/poojakiran/) · [Contact](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/#contact)
 
-I have 3+ years of industry experience delivering client-facing web, cloud and API applications, first as a software engineer and project coordinator and then as a Technical Program Manager. I gather requirements with customers, decide what ships first when requests compete, and get releases ready with engineering and QA. Since 2024 I have built AI agent security tools and tested one of them in an integration with a security startup.
+I work with customers, engineering and QA to turn security requirements into release plans. My 3+ years of industry experience span software engineering, project coordination and technical program management. I recommend release order based on risk, dependencies and capacity. Clients and stakeholders retain approval.
 
 ## Selected work
 
 | Case study | What I did | Evidence |
 | --- | --- | --- |
 | [Partner co-development: Cerberus](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/#case-partner) | Mapped AI agent gateway telemetry to a security startup's event schema, fixed delivery issues, and verified attribution for 3 authenticated identities with no duplicates on replay | Partner-verified. Detector effectiveness and production use were not assessed |
+| [Delivery: Private Company (Confidential Employer)](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/#case-delivery) | Ran delivery for client web, cloud and API releases. Over 92% of milestones on time and 30% fewer reported post-release defects | Candidate-reported |
+| [AI agent security gateway](https://github.com/poojakira/mcp-agent-security-gateway/tree/ff2072a4608cd524b51ff15da849ef38efd9a05d/labs/partner_enablement) | Built a local lab that compares policy decisions with connector receipts and tests approval reuse | Independent simulation with synthetic actors. No Microsoft affiliation or deployment |
 | [Customer discovery: Honeywell Aerospace × ASU](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/#case-discovery) | Interviewed 4 of 12 industry participants, turned their needs into requirements, compared 4 platforms, built a $120,000 proposed first-year plan | Candidate-reported. Academic proposal, not funded or built |
 | [Security governance: EPS Research](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/#case-governance) | Turn AI agent governance requirements into acceptance criteria and recommend implementation order | Public contributor role. Research unpublished |
-| [Delivery: Private Company (Confidential Employer)](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/#case-delivery) | Ran delivery for client web, cloud and API releases. Over 92% of milestones on time and 30% fewer reported post-release defects | Candidate-reported |
 
 ## Security products
 
@@ -39,7 +40,7 @@ Supporting infrastructure: [ATT&CK v19 Core](https://github.com/poojakira/attack
 | Technical Program Manager – Software & Security Delivery | Private Company (Confidential Employer) · full-time | Aug 2023 – Jul 2024 |
 | Associate Technical Project Coordinator & Software Engineer | Private Company (Confidential Employer) · full-time | Jan 2021 – Jul 2023 |
 
-The 3+ years are the two full-time roles. Counting part-time university work, the externship and independent engineering gives 5+ years of combined experience. That total includes 3+ years of full-time professional experience and one year as a Technical Program Manager. Overlapping activities are not counted twice. The >92% on-time milestone delivery and 30% reduction in post-release defect escapes are owner-reported.
+My 3+ years of full-time professional experience include one year as a Technical Program Manager. University work, the academic externship and independent projects are separate. I report >92% on-time milestone delivery and a 30% reduction in reported post-release defects during the TPM role. Internal baseline records are confidential.
 
 ## Education and research
 
@@ -90,9 +91,4 @@ The full browser interfaces run locally using each candidate README. Each assess
 
 </details>
 
-<details>
-<summary><strong>Resume versions</strong></summary>
-
-The [primary resume](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/Pooja_Kiran_Product_Manager_Resume.pdf) and a [Technical Program Manager version](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/Pooja_Kiran_TPM_Resume.pdf) are the two current PDFs. Three earlier versions (Pooja_Kiran_Security_TPM_Resume.pdf, Pooja_Kiran_Research_Program_Manager_Resume.pdf, Pooja_Kiran_TPM_Expanded_Resume.pdf) were retired on December 25, 2026 and remain in the portfolio's Git history. Across reviewed candidates, the dated baseline of 1,755 passing individual tests measures engineering verification only, not customer adoption. [Evidence index](RESUME_METRICS_EVIDENCE.md).
-
-</details>
+The dated baseline of 1,755 passing individual tests measures engineering verification only. See the [evidence index](RESUME_METRICS_EVIDENCE.md) for scope and limitations.
