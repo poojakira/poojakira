@@ -1,0 +1,28 @@
+name: Pinned full-tree audit (read only)
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/pinned-full-tree-audit.yml'
+      - 'audit/pinned_full_tree.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Install PDF text inspection tool
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends poppler-utils
+      - name: Scan pinned public Git objects without executing target code
+        run: python3 audit/pinned_full_tree.py
+      - name: Upload redacted file coverage and review ledger
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: pinned-full-tree-audit
+          path: audit-output/
+          retention-days: 7
