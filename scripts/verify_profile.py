@@ -80,7 +80,7 @@ def main() -> int:
             "Smart Charge Pro",
             "December 1 hosted regression",
             "Pooja_Kiran_Product_Manager_Resume.pdf",
-            "Technical Program Manager | Product Management, AI Security & Partner Enablement",
+            "Security Product Management | AI Security, Identity & Access Management (IAM) | Architecture & Product Decisions",
             "Master of Science in Information Technology",
             "AI Security & Governance (Contributor)",
             "Private Company (Confidential Employer)",
