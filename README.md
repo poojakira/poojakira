@@ -4,16 +4,22 @@
 
 I turn security requirements into decisions engineers can test. For an AI agent, the first question is whether a tool call is authorized. The next is how to tell what actually ran.
 
-## How I work
-
-- **Customer and stakeholder requirements.** I translate client priorities, partner integration constraints and academic interviews into requirements that can be checked before release.
-- **Security product decisions.** I identify where a control can block an action, when a reviewer must intervene and what evidence would change that decision.
-- **Execution and validation.** I recommend release order based on scope, dependencies, engineering capacity and risk. Clients and stakeholders retain approval.
-
 ## Delivery and partner outcomes
 
 - **Partner-verified.** Cerberus confirmed attribution for three authenticated identities and zero additional records on exact replay. The test covered delivery and attribution only.
 - **Candidate-reported.** I report >92% on-time milestone delivery and a 30% reduction in reported post-release defects as Technical Program Manager. Internal baseline records are confidential.
+
+## From customer need to release decision
+
+| Decision | What I did | Evidence boundary |
+| --- | --- | --- |
+| [Discovery](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/#case-discovery) · What should we evaluate? | Grouped interview needs into API authorization, encryption, audit logging and vendor risk. | Academic work, candidate-reported |
+| Strategy · Where should we invest first? | Compared commercial options against requirements and proposed a phased plan. | Funding and adoption remain unproven |
+| [Architecture](https://github.com/poojakira/mcp-agent-security-gateway/pull/212) · Who can stop the call? | Separated the proxy’s forwarding decision from the HTTP caller’s responsibility to enforce policy. | A permitted call still needs execution evidence |
+| [Delivery](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/#case-delivery) · What ships first? | I recommend release order based on capacity, dependencies and risk. Clients retain approval. | Industry experience, candidate-reported |
+| [Validation](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/#case-partner) · Can a partner retry safely? | Replayed an identical batch and checked the receiving system’s record count with the partner. | Exact replay only |
+
+These are separate cases. The academic plan did not fund the independent projects.
 
 ## Selected decisions
 
@@ -34,7 +40,7 @@ Independent products, not commercially released. The four dated candidate assess
 | [MCP Agent Security Gateway](https://github.com/poojakira/mcp-agent-security-gateway) | Block denied calls routed through the stdio proxy. HTTP inspection alone cannot stop an external caller or prove execution |
 | [AWS Agent Identity Guard](https://github.com/poojakira/aws-agent-identity-guard) | Flag risky IAM statements for review before deployment. Static matches cannot establish effective access |
 | [HF Model Provenance Scanner](https://github.com/poojakira/hf-model-provenance-scanner) | Hold artifacts with dangerous serialization or incomplete evidence before loading. Static review cannot establish behavioral safety |
-| [Aegis HealthSec](https://github.com/poojakira/attack-detection-engine) | Replay the same synthetic access events at different thresholds to explain a finding. A rule match cannot establish intent |
+| [Aegis HealthSec](https://github.com/poojakira/attack-detection-engine) | Review synthetic access patterns. The threshold comparison workbench is a [candidate](https://github.com/poojakira/attack-detection-engine/pull/58). A rule match cannot establish intent |
 
 Supporting infrastructure: [ATT&CK v19 Core](https://github.com/poojakira/attack-v19-core) (typed MITRE ATT&CK data for downstream tools). Product management practice: [Carrier OS](https://github.com/poojakira/pooja_carrier-website).
 
@@ -103,9 +109,9 @@ Analysts import bounded synthetic FHIR AuditEvent data into a local React/FastAP
 
 The full browser interfaces run locally using each candidate README. Each assessment links a free guided notebook; its committed cells were executed locally, while the hosted Colab kernel remains **NOT VERIFIED**. There is no verified public hosted full security application. The notebooks and synthetic fixtures do not establish multi-user isolation, continuous monitoring, or production readiness.
 
-</details>
-
 The dated baseline of 1,755 passing individual tests describes separate candidate suites. It does not measure current release readiness. See the [evidence index](RESUME_METRICS_EVIDENCE.md) for scope and limitations.
+
+</details>
 
 ## Professional links
 

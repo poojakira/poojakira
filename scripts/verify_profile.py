@@ -98,6 +98,9 @@ def main() -> int:
         ):
             if marker not in readme:
                 failures.append(f"Missing leadership profile context: {marker}")
+        visible = re.sub(r"<details>.*?</details>", "", readme, flags=re.S)
+        if "1,755" in visible:
+            failures.append("Keep dated aggregate counts inside historical evidence")
         for match in re.finditer(r"\$120,000", readme):
             window = readme[max(0, match.start() - 60) : match.end() + 60].lower()
             if "propos" not in window:
