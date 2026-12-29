@@ -58,8 +58,8 @@ My 3+ years of full-time professional experience include one year as a Technical
 Academic focus at ASU: security.
 
 - **IEEE INDICON 2023** · [A Personalized E-Learning System Using Reinforcement Learning Through Satellite](https://ieeexplore.ieee.org/document/10440852), pp. 800–805. Pooja Kiran, B K Swathi Prasad and Jayahar Sivasubramanian.
-- **IOSR-JCE** · Author, Pooja Kiran. [Smart Charge Pro: Empowering Future Mobility With Advanced Safety And Efficiency In Electric Vehicle Charging Infrastructure](https://doi.org/10.9790/0661-2504010108), vol. 25, issue 4, series I, July–August 2023, pp. 1–8. [Publisher article](https://www.iosrjournals.org/iosr-jce/papers/Vol25-issue4/Ser-1/A2504010108.pdf#page=1)
-- **KSCST 46th Series** · One of three student contributors to [project 46S_BE_5506](https://www.kscst.org.in/spp/46_series/46S_SPP_Sanctioned_Projects_Receipt_of_Report_and_UC_Status_30March2026.pdf#page=216). KSCST sanctioned ₹6,000 for the team project.
+- **IOSR-JCE** · Author, Pooja Kiran. [Smart Charge Pro: Empowering Future Mobility With Advanced Safety And Efficiency In Electric Vehicle Charging Infrastructure](https://www.iosrjournals.org/iosr-jce/papers/Vol25-issue4/Ser-1/A2504010108.pdf#page=1), vol. 25, issue 4, series I, July–August 2023, pp. 1–8. DOI `10.9790/0661-2504010108`.
+- **KSCST 46th Series** · One of three student contributors to [project 46S_BE_5506](https://www.kscst.org.in/spp/46_series/07_46S_SPP_Sanctioned_Projects.pdf#page=111). KSCST sanctioned ₹6,000 for the team project.
 
 ### Training
 
