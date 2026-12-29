@@ -1,10 +1,12 @@
 # Pooja Kiran
 
-**Technical Program Manager | Product Management, AI Security & Partner Enablement**
+**Security Product Management | AI Security, Identity & Access Management (IAM) | Architecture & Product Decisions**
 
 [Portfolio](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/) · [Resume (PDF)](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/Pooja_Kiran_Product_Manager_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/poojakiran/) · [Contact](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/#contact)
 
-I work with customers, engineering and QA to turn security requirements into release plans. My 3+ years of industry experience span software engineering, project coordination and technical program management. I recommend release order based on risk, dependencies and capacity. Clients and stakeholders retain approval.
+I turn complex security problems into product decisions that balance customer protection, technical feasibility and delivery commitments. My 3+ years of industry experience span software engineering, project coordination and technical program management. I recommend release order based on risk, dependencies and capacity. Clients and stakeholders retain approval.
+
+Security Product Management describes my professional focus, not a previously held employment title. My independent products examine authorization before execution, least-privilege identity, non-executing model review and evidence-based investigation. The case studies below distinguish verified outcomes from candidate-reported results and synthetic tests.
 
 ## Selected work
 
