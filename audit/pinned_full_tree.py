@@ -17,20 +17,19 @@ from pathlib import Path, PurePosixPath
 from urllib.parse import unquote, urlsplit
 
 PINS = {
-    "poojakira": "e1975d88c7ba10a947eed343b69e05ad1b894c99",
+    "poojakira": "f0b6c76870e50a3329902c801c68879d65632f41",
     "Pooja_Kiran_Portfolio_Website": "0edf1c4d0ca4c148a7ab5569b767ca428b023dd0",
-    "mcp-agent-security-gateway": "c87053dcc22a0d9d070746e464502a9fb19d30eb",
+    "mcp-agent-security-gateway": "de61d044f4fca270f1858467ccc5268d5c6d9520",
     "aws-agent-identity-guard": "b8402bc3363d1493ae4bcc66ead2cd8151327cec",
-    "hf-model-provenance-scanner": "05b7b310b57db1e2ad213e02575eed9b52c4b081",
+    "hf-model-provenance-scanner": "66af02ed9e3ffad897cb643dc5b359b5d1136553",
     "attack-detection-engine": "b6abda999dbfdfc2777f817ea4b3046f0516cf7f",
-    "attack-v19-core": "c84459c1083eec953a13625abb670258e216b674",
+    "attack-v19-core": "37d928416b94244f0bed3b66bd4ed5e015c4d499",
     "pooja_carrier-website": "5ad5de658707ff91c7208d9646afe6dc591d4669",
 }
+# Historical independent counts remain applicable only to unchanged pins.
 EXPECTED = {
-    "poojakira": 37, "Pooja_Kiran_Portfolio_Website": 73,
-    "mcp-agent-security-gateway": 235, "aws-agent-identity-guard": 93,
-    "hf-model-provenance-scanner": 182, "attack-detection-engine": 144,
-    "attack-v19-core": 87, "pooja_carrier-website": 34,
+    "Pooja_Kiran_Portfolio_Website": 73, "aws-agent-identity-guard": 93,
+    "attack-detection-engine": 144, "pooja_carrier-website": 34,
 }
 SECRET = {
     "AWS_ACCESS_KEY_PATTERN": re.compile(r"\b(?:AKIA|ASIA)[A-Z0-9]{16}\b"),
@@ -48,7 +47,7 @@ CLAIMS = {
     "CROSS_ORG_INTEGRATION_REVIEW": re.compile(r"\b(?:Microsoft Graph|Security Copilot|Sentinel|Honeywell|Cerberus|EPS Research)\b", re.I),
     "WEAK_GATE_REVIEW": re.compile(r"\|\|\s*true\b|continue-on-error\s*:\s*true|pytest\.skip\(|--no-audit\b", re.I),
 }
-MD_LINK = re.compile(r"(?<!!)\[[^\]\n]*\]\(\s*<?([^)\s>]+)>?(?:\s+[^)]*)?\)")
+MD_LINK = re.compile(r"!?\[[^\]\n]*\]\(\s*<?([^)\s>]+)>?(?:\s+[^)]*)?\)")
 BINARY = {".pkl", ".pickle", ".gguf", ".safetensors", ".elf", ".png", ".jpg", ".jpeg", ".webp", ".pdf", ".b85"}
 TEXT_ARTIFACTS = {".md", ".rst", ".txt", ".svg", ".html", ".tex", ".json", ".yaml", ".yml", ".toml", ".py", ".ts", ".tsx", ".js", ".mjs", ".css", ".sh", ".ps1", ".c", ".cpp", ".hpp", ".rs", ".tf", ".rego", ".xml", ".ini", ".conf", ".example", ".lock"}
 OUT = Path("audit-output").resolve()
@@ -134,6 +133,10 @@ with tempfile.TemporaryDirectory(prefix="pinned-public-audit-") as temporary:
             mode, kind, blob = header.decode().split()
             entries.append((mode, kind, blob, raw_path.decode("utf-8", errors="surrogateescape")))
         paths = {entry[3] for entry in entries}
+        if len(paths) != len(entries):
+            raise RuntimeError("Duplicate tree path: " + repo)
+        expected_blobs = sum(kind == "blob" for _, kind, _, _ in entries)
+        ledger_start = len(ledger)
         counts = Counter()
         for mode, kind, blob, path in entries:
             suffix = PurePosixPath(path).suffix.lower()
@@ -182,9 +185,12 @@ with tempfile.TemporaryDirectory(prefix="pinned-public-audit-") as temporary:
             ledger.append({"repository": repo, "commit": pin, "path": path, "blob": blob,
                            "sha256": hashlib.sha256(raw).hexdigest(), "bytes": len(raw),
                            "lines": lines, "coverage": state, "syntax": parse})
-        if counts["files"] != EXPECTED[repo]:
+        if counts["files"] != expected_blobs or len(ledger) - ledger_start != len(entries):
             raise RuntimeError("Inventory mismatch: " + repo)
-        summary[repo] = dict(counts)
+        if repo in EXPECTED and counts["files"] != EXPECTED[repo]:
+            raise RuntimeError("Historical inventory mismatch: " + repo)
+        summary[repo] = {**dict(counts), "pin": pin, "tree_entries": len(entries),
+                         "independent_count_available": repo in EXPECTED}
         print("AUDIT_REPO", repo, json.dumps(dict(counts), sort_keys=True))
 for name, rows, fields in (
     ("file-ledger.csv", ledger, ["repository", "commit", "path", "blob", "sha256", "bytes", "lines", "coverage", "syntax"]),
@@ -199,7 +205,8 @@ result = {"repositories": summary, "files": len(ledger), "findings_by_rule": dic
           "limitations": ["Lexical findings are review candidates, not confirmed defects.",
                           "No target code or model artifact executed.",
                           "Binary hashes do not establish visual correctness or safety.",
-                          "No semantic correctness, full link availability or independent review asserted."]}
+                          "No semantic correctness, full link availability or independent review asserted.",
+                          "Changed pins use enumerated tree counts, not independently established counts."]}
 (OUT / "summary.json").write_text(json.dumps(result, indent=2) + "\n")
 print("AUDIT_SUMMARY", json.dumps(result, sort_keys=True))
 for row in findings:
