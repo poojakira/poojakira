@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="430" viewBox="0 0 1280 430" role="img" aria-labelledby="ttl desc">
-<title id="ttl">Pooja Kiran, Security Engineer</title>
-<desc id="desc">Futuristic isometric security-system mesh illustrating the boundaries between agents, workload identities, and model artifacts.</desc>
+<title id="ttl">Pooja Kiran | Security Product Management</title>
+<desc id="desc">Decorative illustration of agent security, identity and model review.</desc>
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07101e"/><stop offset="0.65" stop-color="#0a1728"/><stop offset="1" stop-color="#050b16"/></linearGradient>
 <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2b94b2" stop-opacity=".62"/><stop offset=".45" stop-color="#103e67" stop-opacity=".22"/><stop offset="1" stop-color="#407bd4" stop-opacity=".46"/></linearGradient>
@@ -24,12 +24,12 @@
 <path d="M0 354 L680 354" stroke="#70cae8" opacity=".22"/><path d="M0 356 L680 356" stroke="#132c44" opacity=".8"/>
 <g opacity=".17" stroke="#2b85a6"><path d="M725 0L1170 430M815 0L1260 430M905 0L1280 360M1190 0L720 430" /></g>
 <rect x="58" y="58" width="4" height="295" rx="2" fill="#42bad6"/>
-<text x="88" y="112" fill="#7cc8df" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="4">SECURITY ENGINEERING</text>
+<text x="88" y="112" fill="#7cc8df" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="4">SECURITY PRODUCT MANAGEMENT</text>
 <text x="88" y="192" fill="#eff7fe" font-family="Arial, Helvetica, sans-serif" font-size="55" font-weight="700" letter-spacing="-1.4">POOJA KIRAN</text>
 <text x="89" y="238" fill="#a7ccde" font-family="Arial, Helvetica, sans-serif" font-size="23">Agent Security  /  Application Security  /  Cloud IAM</text>
-<text x="90" y="279" fill="#cadce6" font-family="Arial, Helvetica, sans-serif" font-size="17">Engineering controls where software gains authority.</text>
+<text x="90" y="279" fill="#cadce6" font-family="Arial, Helvetica, sans-serif" font-size="17">Where should a tool call be authorized?</text>
 <text x="90" y="309" fill="#8bafc3" font-family="Arial, Helvetica, sans-serif" font-size="15">Identity.  Capability.  Authorization.  Execution.  Evidence.</text>
-<text x="89" y="381" fill="#587f97" font-family="monospace" font-size="15" letter-spacing=".8">PYTHON    MCP / JSON-RPC    IAM    MODEL PROVENANCE</text>
+<text x="89" y="381" fill="#9cc6d7" font-family="monospace" font-size="15" letter-spacing=".8">PYTHON    MCP / JSON-RPC    IAM    MODEL PROVENANCE</text>
 <circle cx="984" cy="212" r="198" fill="url(#glow)" class="breathe"/>
 <g stroke="#45aace" stroke-width="1.5" fill="none" opacity=".54">
 <ellipse cx="984" cy="212" rx="220" ry="85" transform="rotate(-24 984 212)" class="orbit"/>

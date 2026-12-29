@@ -19,6 +19,7 @@ REQUIRED = (
 )
 
 FORBIDDEN_ACTIVE = (
+    "co-author",
     "scope: prototype security gateway",
     "integration-topology prototype",
     "aerosec",
@@ -78,6 +79,11 @@ def main() -> int:
             "1,755 passing individual tests",
             "Student Worker III – IT Grader",
             "Smart Charge Pro",
+            "Author, Pooja Kiran",
+            "https://doi.org/10.9790/0661-2504010108",
+            "₹6,000 for the team project",
+            "AWS Academy Graduate - Cloud Architecting - Training Badge",
+            "AWS Academy Graduate - Cloud Security Foundations - Training Badge",
             "December 1 hosted regression",
             "Pooja_Kiran_Product_Manager_Resume.pdf",
             "Security Product Management | AI Security, Identity & Access Management (IAM) | Architecture & Product Decisions",
