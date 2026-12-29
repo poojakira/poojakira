@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-labelledby="title description">
-<title id="title">Pooja Kiran — Technical Program Manager</title>
-<desc id="description">Strategy, engineering judgment and accountable delivery.</desc>
+<title id="title">Pooja Kiran | Security Product Management</title>
+<desc id="description">AI security and identity management.</desc>
 <rect width="1200" height="250" rx="12" fill="#0d1927"/>
 <path d="M54 45H1146" stroke="#536b84"/>
 <rect x="54" y="65" width="5" height="123" rx="2" fill="#91bdf2"/>
 <g font-family="Arial, Helvetica, sans-serif">
 <text x="83" y="110" fill="#f3f7fb" font-size="48" font-weight="700">POOJA KIRAN</text>
-<text x="85" y="150" fill="#b7d6ff" font-size="24" font-weight="600">TECHNICAL PROGRAM MANAGER</text>
-<text x="85" y="181" fill="#d7e3ef" font-size="21">AI Governance · Security · Engineering Delivery</text>
-<text x="85" y="220" fill="#a7bbd0" font-size="17">Strategy. Engineering judgment. Accountable delivery.</text>
+<text x="85" y="150" fill="#b7d6ff" font-size="24" font-weight="600">SECURITY PRODUCT MANAGEMENT</text>
+<text x="85" y="181" fill="#d7e3ef" font-size="21">AI Security · Identity &amp; Access Management (IAM)</text>
+<text x="85" y="220" fill="#a7bbd0" font-size="17">Architecture &amp; Product Decisions</text>
 </g>
 <g fill="none" stroke="#536b84" stroke-width="1.5">
 <path d="M840 90H950L1000 125H1100M840 125H950L1000 160H1100M840 160H950L1000 90H1100"/>
