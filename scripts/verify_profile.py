@@ -80,7 +80,9 @@ def main() -> int:
             "Student Worker III – IT Grader",
             "Smart Charge Pro",
             "Author, Pooja Kiran",
-            "https://doi.org/10.9790/0661-2504010108",
+            "10.9790/0661-2504010108",
+            "https://www.iosrjournals.org/iosr-jce/papers/Vol25-issue4/Ser-1/A2504010108.pdf",
+            "07_46S_SPP_Sanctioned_Projects.pdf#page=111",
             "₹6,000 for the team project",
             "AWS Academy Graduate - Cloud Architecting - Training Badge",
             "AWS Academy Graduate - Cloud Security Foundations - Training Badge",
@@ -96,6 +98,9 @@ def main() -> int:
         ):
             if marker not in readme:
                 failures.append(f"Missing leadership profile context: {marker}")
+        visible = re.sub(r"<details>.*?</details>", "", readme, flags=re.S)
+        if "1,755" in visible:
+            failures.append("Keep dated aggregate counts inside historical evidence")
         for match in re.finditer(r"\$120,000", readme):
             window = readme[max(0, match.start() - 60) : match.end() + 60].lower()
             if "propos" not in window:

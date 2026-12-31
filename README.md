@@ -2,18 +2,26 @@
 
 **Security Product Management | AI Security, Identity & Access Management (IAM) | Architecture & Product Decisions**
 
-I turn security requirements into decisions engineers can test. For an AI agent, the first question is whether a tool call is authorized. The next is how to tell what actually ran.
+I design controls for AI agents and define what reviewers need to see before release. A gateway can authorize a tool call. Only evidence from the receiving system can tell us what changed.
 
-## How I work
-
-- **Customer and stakeholder requirements.** I translate client priorities, partner integration constraints and academic interviews into requirements that can be checked before release.
-- **Security product decisions.** I identify where a control can block an action, when a reviewer must intervene and what evidence would change that decision.
-- **Execution and validation.** I recommend release order based on scope, dependencies, engineering capacity and risk. Clients and stakeholders retain approval.
+[Compare authorization with execution in the local lab](https://github.com/poojakira/mcp-agent-security-gateway/tree/ff2072a4608cd524b51ff15da849ef38efd9a05d/labs/partner_enablement) · [Review a controlled IAM policy change](https://github.com/poojakira/aws-agent-identity-guard/blob/0e0a0dd3b9c897585bf073018b7c94f245b26083/docs/PRODUCT.md)
 
 ## Delivery and partner outcomes
 
-- **Partner-verified.** Cerberus confirmed attribution for three authenticated identities and zero additional records on exact replay. The test covered delivery and attribution only.
-- **Candidate-reported.** I report >92% on-time milestone delivery and a 30% reduction in reported post-release defects as Technical Program Manager. Internal baseline records are confidential.
+- **Partner-verified.** I report that Cerberus confirmed attribution for three authenticated identities and zero additional records on exact replay. The test covered delivery and attribution only. The correspondence is private.
+- **Candidate-reported.** I report >92% on-time milestone delivery and a 30% reduction in reported post-release defects as Technical Program Manager. Internal baseline records are confidential. The figures describe the team’s delivery period and cannot isolate my contribution.
+
+## From customer need to release decision
+
+| Decision | What I did | Evidence boundary |
+| --- | --- | --- |
+| [Discovery](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/#case-discovery) · What should we evaluate? | Grouped interview needs into API authorization, encryption, audit logging and vendor risk. | Academic work, candidate-reported |
+| Strategy · Where should we invest first? | Compared commercial options against requirements and proposed a phased plan. | Funding and adoption remain unproven |
+| [Architecture](https://github.com/poojakira/mcp-agent-security-gateway/pull/212) · Who can stop the call? | Separated the proxy’s forwarding decision from the HTTP caller’s responsibility to enforce policy. | A permitted call still needs execution evidence |
+| [Delivery](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/#case-delivery) · What ships first? | I recommend release order based on capacity, dependencies and risk. Clients retain approval. | Industry experience, candidate-reported |
+| [Validation](https://poojakira.github.io/Pooja_Kiran_Portfolio_Website/#case-partner) · Can a partner retry safely? | Replayed an identical batch and checked the receiving system’s record count with the partner. | Exact replay only |
+
+These are separate cases. The academic plan did not fund the independent projects.
 
 ## Selected decisions
 
@@ -27,14 +35,14 @@ I turn security requirements into decisions engineers can test. For an AI agent,
 
 ## Security products
 
-Independent products, not commercially released. The four dated candidate assessments below remain PARTIAL.
+These independent projects have no verified commercial deployment. The four PARTIAL assessments below apply only to their linked revisions. Check the open pull requests for current release work.
 
 | Product | Problem it addresses |
 | --- | --- |
 | [MCP Agent Security Gateway](https://github.com/poojakira/mcp-agent-security-gateway) | Block denied calls routed through the stdio proxy. HTTP inspection alone cannot stop an external caller or prove execution |
 | [AWS Agent Identity Guard](https://github.com/poojakira/aws-agent-identity-guard) | Flag risky IAM statements for review before deployment. Static matches cannot establish effective access |
 | [HF Model Provenance Scanner](https://github.com/poojakira/hf-model-provenance-scanner) | Hold artifacts with dangerous serialization or incomplete evidence before loading. Static review cannot establish behavioral safety |
-| [Aegis HealthSec](https://github.com/poojakira/attack-detection-engine) | Replay the same synthetic access events at different thresholds to explain a finding. A rule match cannot establish intent |
+| [Aegis HealthSec](https://github.com/poojakira/attack-detection-engine) | Review synthetic access patterns. The threshold comparison workbench is a [candidate](https://github.com/poojakira/attack-detection-engine/pull/58). A rule match cannot establish intent |
 
 Supporting infrastructure: [ATT&CK v19 Core](https://github.com/poojakira/attack-v19-core) (typed MITRE ATT&CK data for downstream tools). Product management practice: [Carrier OS](https://github.com/poojakira/pooja_carrier-website).
 
@@ -58,8 +66,8 @@ My 3+ years of full-time professional experience include one year as a Technical
 Academic focus at ASU: security.
 
 - **IEEE INDICON 2023** · [A Personalized E-Learning System Using Reinforcement Learning Through Satellite](https://ieeexplore.ieee.org/document/10440852), pp. 800–805. Pooja Kiran, B K Swathi Prasad and Jayahar Sivasubramanian.
-- **IOSR-JCE** · Author, Pooja Kiran. [Smart Charge Pro: Empowering Future Mobility With Advanced Safety And Efficiency In Electric Vehicle Charging Infrastructure](https://doi.org/10.9790/0661-2504010108), vol. 25, issue 4, series I, July–August 2023, pp. 1–8. [Publisher article](https://www.iosrjournals.org/iosr-jce/papers/Vol25-issue4/Ser-1/A2504010108.pdf#page=1)
-- **KSCST 46th Series** · One of three student contributors to [project 46S_BE_5506](https://www.kscst.org.in/spp/46_series/46S_SPP_Sanctioned_Projects_Receipt_of_Report_and_UC_Status_30March2026.pdf#page=216). KSCST sanctioned ₹6,000 for the team project.
+- **IOSR-JCE** · Author, Pooja Kiran. [Smart Charge Pro: Empowering Future Mobility With Advanced Safety And Efficiency In Electric Vehicle Charging Infrastructure](https://www.iosrjournals.org/iosr-jce/papers/Vol25-issue4/Ser-1/A2504010108.pdf#page=1), vol. 25, issue 4, series I, July–August 2023, pp. 1–8. DOI `10.9790/0661-2504010108`.
+- **KSCST 46th Series** · One of three student contributors to [project 46S_BE_5506](https://www.kscst.org.in/spp/46_series/07_46S_SPP_Sanctioned_Projects.pdf#page=111). KSCST sanctioned ₹6,000 for the team project.
 
 ### Training
 
@@ -98,14 +106,14 @@ ML supply-chain reviewers compare supported local artifacts through a sealed sta
 Analysts import bounded synthetic FHIR AuditEvent data into a local React/FastAPI investigation workbench, inspect canonical detector/correlation evidence persisted in PostgreSQL, change thresholds, rerun the same dataset, and export checksummed reports. This is batch investigation.
 
 - **332 passed / 0 skipped · 82.47% local statement coverage** at source [`aa45efd2f9f7`](https://github.com/poojakira/attack-detection-engine/blob/aa45efd2f9f7e229a0ae7b7f8d77adac18d96e83/README.md).
-- Historical hosted [CI run 44431212087](https://github.com/poojakira/attack-detection-engine/actions/runs/44431212087) was **queued / NOT VERIFIED** at the November 19, 2026 18:12 UTC recheck. A separate [December 1 hosted regression](https://github.com/poojakira/Pooja_Kiran_Portfolio_Website/actions/runs/46730578320) reproduced the same reviewed candidate with 332 passing tests and 82.47% coverage. This does not establish production readiness. Hard parser/detector process deadlines, complete FHIR conformance, PHI/privacy/recovery/load approval, and hostile public hosting remain open.
+- Historical hosted CI run 44431212087 (historical URL unavailable, see [the evidence index](RESUME_METRICS_EVIDENCE.md))<!-- https://github.com/poojakira/attack-detection-engine/actions/runs/44431212087 --> was **queued / NOT VERIFIED** at the November 19, 2026 18:12 UTC recheck. A separate [December 1 hosted regression](https://github.com/poojakira/Pooja_Kiran_Portfolio_Website/actions/runs/46730578320) reproduced the same reviewed candidate with 332 passing tests and 82.47% coverage. This does not establish production readiness. Hard parser/detector process deadlines, complete FHIR conformance, PHI/privacy/recovery/load approval, and hostile public hosting remain open.
 - [Source-scoped manifest](https://raw.githubusercontent.com/poojakira/attack-detection-engine/875299dd6a7ed061df792d1150371c688383fc05/release-evidence/manifest.json) · [PARTIAL release assessment](https://github.com/poojakira/attack-detection-engine/blob/875299dd6a7ed061df792d1150371c688383fc05/release-evidence/RELEASE_ASSESSMENT.md) · [Candidate PR](https://github.com/poojakira/attack-detection-engine/pull/58)
 
 The full browser interfaces run locally using each candidate README. Each assessment links a free guided notebook; its committed cells were executed locally, while the hosted Colab kernel remains **NOT VERIFIED**. There is no verified public hosted full security application. The notebooks and synthetic fixtures do not establish multi-user isolation, continuous monitoring, or production readiness.
 
-</details>
-
 The dated baseline of 1,755 passing individual tests describes separate candidate suites. It does not measure current release readiness. See the [evidence index](RESUME_METRICS_EVIDENCE.md) for scope and limitations.
+
+</details>
 
 ## Professional links
 
