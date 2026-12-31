@@ -2,12 +2,14 @@
 
 **Security Product Management | AI Security, Identity & Access Management (IAM) | Architecture & Product Decisions**
 
-I turn security requirements into decisions engineers can test. For an AI agent, the first question is whether a tool call is authorized. The next is how to tell what actually ran.
+I design controls for AI agents and define what reviewers need to see before release. A gateway can authorize a tool call. Only evidence from the receiving system can tell us what changed.
+
+[Compare authorization with execution in the local lab](https://github.com/poojakira/mcp-agent-security-gateway/tree/ff2072a4608cd524b51ff15da849ef38efd9a05d/labs/partner_enablement) · [Review a controlled IAM policy change](https://github.com/poojakira/aws-agent-identity-guard/blob/0e0a0dd3b9c897585bf073018b7c94f245b26083/docs/PRODUCT.md)
 
 ## Delivery and partner outcomes
 
-- **Partner-verified.** Cerberus confirmed attribution for three authenticated identities and zero additional records on exact replay. The test covered delivery and attribution only.
-- **Candidate-reported.** I report >92% on-time milestone delivery and a 30% reduction in reported post-release defects as Technical Program Manager. Internal baseline records are confidential.
+- **Partner-verified.** I report that Cerberus confirmed attribution for three authenticated identities and zero additional records on exact replay. The test covered delivery and attribution only. The correspondence is private.
+- **Candidate-reported.** I report >92% on-time milestone delivery and a 30% reduction in reported post-release defects as Technical Program Manager. Internal baseline records are confidential. The figures describe the team’s delivery period and cannot isolate my contribution.
 
 ## From customer need to release decision
 
@@ -33,7 +35,7 @@ These are separate cases. The academic plan did not fund the independent project
 
 ## Security products
 
-Independent products, not commercially released. The four dated candidate assessments below remain PARTIAL.
+These independent projects have no verified commercial deployment. The four PARTIAL assessments below apply only to their linked revisions. Check the open pull requests for current release work.
 
 | Product | Problem it addresses |
 | --- | --- |
